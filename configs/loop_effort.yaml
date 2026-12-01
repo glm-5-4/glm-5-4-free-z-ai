@@ -1,0 +1,5 @@
+model: glm-5.4
+architecture: loop_transformer_750b_2pass
+context_window: 1000000
+vision_inputs: [image, video]
+default_effort: high
